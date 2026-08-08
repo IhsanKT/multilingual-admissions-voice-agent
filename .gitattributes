@@ -5,5 +5,7 @@
 # Binary: never touch these.
 *.wav binary
 *.onnx binary
+*.png binary
+*.jpg binary
 *.pdf binary
 *.docx binary

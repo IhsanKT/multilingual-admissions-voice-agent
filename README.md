@@ -10,6 +10,14 @@ The shipped example is IIT Madras. **To use it for your college you edit one
 YAML file and drop your documents in a folder** — no code changes. See
 [Make it your college](#make-it-your-college).
 
+![The assistant waiting for a question in Malayalam: the assistant's name and
+institution in the header, a language picker, the microphone orb, and four
+example questions in Malayalam script](docs/screenshot.png)
+
+Everything on that page comes from `institution.yaml` and `languages.py` —
+the name, the tagline, the language list and the example questions all arrive
+from `GET /config`. Nothing in the page is hardcoded to a college.
+
 ```
 browser mic  ──16 kHz PCM──▶  Silero VAD  ──utterance──▶  Groq Whisper (STT)
                                                                  │
@@ -207,3 +215,13 @@ immediately and `generate_assets.py` is purely a latency optimisation.
   with a warning rather than aborting the whole re-index.
 - **Twilio path.** `backend/twilio_server.py` still works but needs a public URL
   (ngrok) and a Twilio number. Not covered by the browser setup.
+
+---
+
+## License
+
+[MIT](LICENSE) — use it, fork it, run it for your own institution.
+
+The licence covers the code. The contents of `data/` are third-party facts
+compiled from public sources and carry no warranty of accuracy; replace them
+with your own before deploying this anywhere real.
