@@ -1,0 +1,185 @@
+IIT MADRAS — DETAILED REFERENCE FOR THE ADMISSIONS HELPLINE
+
+Supplementary detail to the golden summary. Compiled from public sources
+(iitm.ac.in, JoSAA, NIRF 2025, published placement reports). Verify current
+figures at iitm.ac.in before quoting them as final.
+
+### ACADEMIC DEPARTMENTS
+IIT Madras has sixteen academic departments spanning engineering, pure sciences,
+management and humanities:
+Aerospace Engineering; Applied Mechanics and Biomedical Engineering;
+Biotechnology; Chemical Engineering; Chemistry; Civil Engineering;
+Computer Science and Engineering; Data Science and Artificial Intelligence;
+Electrical Engineering; Engineering Design; Humanities and Social Sciences;
+Management Studies; Mathematics; Mechanical Engineering; Medical Science and
+Technology; Metallurgical and Materials Engineering; Ocean Engineering;
+and Physics.
+
+### ADMISSION PROCESS FOR B.TECH — STEP BY STEP
+Step 1. Appear for JEE Main, conducted by the National Testing Agency.
+Step 2. Qualify for JEE Advanced. Only the top candidates from JEE Main are
+eligible; the exact number is announced each year by the conducting IIT.
+Step 3. Appear for JEE Advanced, conducted by one of the IITs on rotation.
+Step 4. Register for JoSAA counselling, the Joint Seat Allocation Authority
+process that allocates seats across all IITs, NITs and other centrally funded
+institutes.
+Step 5. Fill in choices of institute and branch in order of preference.
+Step 6. Seats are allotted over several rounds based on rank, category and
+choice. Accept the seat, pay the fee and report for document verification.
+Step 7. Complete physical reporting and registration at IIT Madras.
+
+Eligibility in brief: pass Class 12 or equivalent with Physics, Chemistry and
+Mathematics as subjects, and satisfy the minimum aggregate percentage or
+top-20-percentile rule set by the JEE Advanced authority for that year. There
+is an age limit and a limit on the number of attempts at JEE Advanced; both are
+announced in the JEE Advanced information brochure each year.
+
+### CATEGORIES AND RESERVATION
+Seat reservation follows Government of India norms:
+- Open or General category
+- Economically Weaker Section (EWS)
+- Other Backward Classes, Non-Creamy Layer (OBC-NCL)
+- Scheduled Caste (SC)
+- Scheduled Tribe (ST)
+- Persons with Disability (PwD), as a horizontal reservation across categories
+Supernumerary seats are provided for female candidates to improve gender
+balance. Category certificates in the prescribed format are required at
+document verification.
+
+### WHAT DECIDES A CUT OFF
+The closing rank for a branch depends on how many candidates appeared, the
+difficulty of the paper that year, the number of seats in that branch, and how
+candidates ranked their preferences in JoSAA. A branch that closed at a
+particular rank one year can close noticeably higher or lower the next year.
+Callers asking whether a specific rank will secure a specific branch should be
+told the indicative closing rank and reminded that it is not a guarantee.
+
+### FEES IN DETAIL
+The undergraduate fee has several components: tuition fee, one-time admission
+charges, hostel room rent, mess advance, and miscellaneous charges covering
+examination, library, medical and student amenities.
+Approximate annual figures for a general category B.Tech student:
+- Tuition: 200000 rupees per year
+- Hostel: about 15750 rupees per semester, roughly 40000 rupees per year
+- Mess: about 34000 rupees per year
+- Total including miscellaneous charges: about 320000 rupees per year
+Tuition fee concessions apply automatically for SC, ST and PwD students.
+Students from families earning below 100000 rupees a year and below 500000
+rupees a year receive full and partial tuition waivers respectively under the
+national fee remission scheme for IITs.
+Educational loans are available from all nationalised banks against the
+admission offer letter.
+
+### SCHOLARSHIPS IN DETAIL
+IIT Madras administers more than 25 scholarship schemes, funded by the
+institute, by alumni and by corporate donors.
+Merit-cum-Means scholarship: family income below 450000 rupees per year and a
+minimum GPA of 5.0. Covers 67 percent of the tuition fee. Roughly 25 percent of
+admitted students receive it.
+Free Studentship: for students who meet the means criterion but need fuller
+support.
+SC and ST scholarship: family income below 450000 rupees per year and a minimum
+GPA of 5.0. Covers tuition, provides free mess charges and a pocket allowance
+of 250 rupees per month.
+Institute merit prizes and endowment scholarships are awarded on academic
+performance regardless of income.
+Students should apply through the student portal after joining; scholarships
+are not part of the JoSAA application.
+
+### PLACEMENTS IN DETAIL
+Placement is coordinated by the Centre for Career and Guidance. The season
+opens on 1 December each year and runs in two phases.
+From the most recently published season:
+- Total students placed: 1091
+- Total offers: 1612
+- Pre-placement offers: 407
+- Companies participating: more than 480
+- Highest package: 4.3 crore rupees per annum
+- Average package: about 24.2 lakh rupees per annum
+- Median package: about 18.5 lakh rupees per annum
+- Students with packages above 1 crore rupees: 25
+- B.Tech and Dual Degree placement rate: about 80.79 percent
+- M.Tech placement rate: about 75 percent
+Sectors recruiting include software and product engineering, quantitative
+finance and trading, consulting, analytics, core engineering, semiconductors and
+research.
+Recruiters include Microsoft, Google, Amazon, Goldman Sachs, Deloitte, Jane
+Street, APT Portfolio, Rubrik, BlackRock, Databricks, Glean and Da Vinci.
+Internships for pre-final year students run through a separate internship drive,
+and a strong internship frequently converts into a pre-placement offer.
+
+### HOSTELS AND STUDENT LIFE IN DETAIL
+Twenty hostels, named after Indian rivers such as Ganga, Godavari, Cauvery,
+Krishna, Narmada, Saraswathi, Sharavathi, Tapti, Jamuna, Mandakini, Alakananda,
+Brahmaputra, Sindhu, Pampa and Mahanadi. Fifteen are for men and five for women.
+First year students are usually accommodated in twin sharing rooms.
+Each hostel has its own mess with vegetarian and non-vegetarian options, a
+common room, a library, washing machines and sports facilities.
+Campus amenities include the Central Library, a hospital with resident doctors,
+State Bank of India and Canara Bank branches, a post office, shopping complex,
+gymnasium, swimming pool, athletics stadium, cricket and football grounds, and
+courts for tennis, badminton, squash, basketball and volleyball.
+Shaastra is the annual technical festival and Saarang is the annual cultural
+festival; both are entirely student organised and among the largest of their
+kind in India.
+More than 50 student clubs cover robotics, programming, aeromodelling, finance,
+debating, music, dance, film, photography and social service.
+The campus sits inside a protected forest, and spotted deer and blackbuck move
+freely between the academic and hostel zones.
+
+### RESEARCH AND INDUSTRY
+The IIT Madras Research Park was the first university based research park in
+India and hosts corporate research and development centres alongside startups.
+The institute runs an active incubation cell that has supported a large number
+of deep technology startups.
+Research strengths include artificial intelligence and data science, robotics,
+electric mobility, semiconductors and microelectronics, biotechnology and
+medical technology, ocean and offshore engineering, and advanced materials.
+IIT Madras also runs a large online BS degree in Data Science and Applications,
+open to learners without a JEE rank, admitted through a qualifier process.
+
+### FREQUENTLY ASKED QUESTIONS
+
+Q: How do I get admission to B.Tech at IIT Madras?
+A: Qualify JEE Main, then JEE Advanced, then take part in JoSAA counselling. A
+seat is allotted based on your JEE Advanced rank, your category and the branch
+preferences you fill in.
+
+Q: What is the fee for B.Tech?
+A: About 200000 rupees a year in tuition for the general category, and about
+320000 rupees a year in total including hostel, mess and other charges. Waivers
+and scholarships reduce this substantially for eligible students.
+
+Q: Which branches does IIT Madras offer?
+A: Twelve B.Tech and Dual Degree disciplines, including Computer Science and
+Engineering, Electrical, Mechanical, Civil, Chemical, Aerospace, Engineering
+Physics, Metallurgical and Materials, Naval Architecture and Ocean Engineering,
+Engineering Design, Computational Engineering and Mechanics, and Instrumentation
+and Biomedical Engineering.
+
+Q: What rank do I need for Computer Science?
+A: In the 2025 JEE Advanced counselling, Computer Science and Engineering closed
+at about rank 171 in the General category. Closing ranks shift every year, so
+treat that as indicative.
+
+Q: How are the placements?
+A: Strong. In the most recent published season, 1091 students were placed from
+1612 offers by more than 480 companies, with an average package of about 24.2
+lakh rupees and a highest package of 4.3 crore rupees.
+
+Q: Is hostel accommodation guaranteed?
+A: Yes, all undergraduate students are accommodated in one of the twenty
+hostels on campus.
+
+Q: Can I get a scholarship?
+A: Yes. More than 25 schemes exist. The main need based one is the
+Merit-cum-Means scholarship for families earning below 450000 rupees a year,
+which covers 67 percent of tuition.
+
+Q: Where is IIT Madras located?
+A: On a 617 acre campus on Sardar Patel Road in Chennai, Tamil Nadu, between
+Adyar and Velachery. The postal address is IIT P.O., Chennai 600 036.
+
+Q: What is the ranking of IIT Madras?
+A: It was ranked first in India in both the Overall and Engineering categories
+of the NIRF 2025 rankings.

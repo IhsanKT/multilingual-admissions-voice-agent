@@ -1,0 +1,30 @@
+wheel
+
+# --- Core Server ---
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+websockets
+
+# --- Cloud AI (free tier) ---
+groq                    # STT  : whisper-large-v3-turbo (+ brain fallback)
+google-genai            # Brain: gemini-3.1-flash-lite
+httpx                   # TTS  : Sarvam bulbul:v3 (REST fallback)
+
+# --- Local, CPU-only ---
+numpy
+onnxruntime             # Silero VAD + Chroma's built-in MiniLM embedder
+chromadb                # RAG vector store (ships its own ONNX embedder --
+                        # this is why we do NOT need torch/sentence-transformers)
+langchain-text-splitters
+
+# --- RAG document loaders ---
+PyPDF2
+python-docx
+
+# --- Database (optional: no-op when SUPABASE_URL is unset) ---
+supabase
+
+# --- Python 3.13 removed the stdlib `audioop` module ---
+audioop-lts; python_version >= "3.13"

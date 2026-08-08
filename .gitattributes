@@ -1,0 +1,9 @@
+# Normalise text to LF in the repository. Without this, a checkout on macOS or
+# Linux shows every file as modified after one on Windows.
+* text=auto eol=lf
+
+# Binary: never touch these.
+*.wav binary
+*.onnx binary
+*.pdf binary
+*.docx binary

@@ -1,0 +1,34 @@
+# Secrets -- never commit these
+.env
+db/.env
+*.pem
+*.key
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Generated at setup time -- see the README
+#   models/    silero_vad.onnx, downloaded in step 3
+#   rag_db/    the Chroma store, built by `python -m llm.seed_brain`
+models/
+rag_db/
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Scratch
+*.log
+test.py
+ragQ&A.docx
+rag_training_data.pdf

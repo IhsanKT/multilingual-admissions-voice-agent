@@ -1,0 +1,96 @@
+# ============================================================================
+#  THE ONLY FILE YOU NEED TO EDIT TO USE THIS FOR YOUR OWN COLLEGE.
+#
+#  1. Change the values below.
+#  2. Delete the files in data/ and drop in your own (.txt .md .pdf .docx .json).
+#  3. Run:  python -m llm.seed_brain
+#  4. Run:  python generate_assets.py --all      (re-records the spoken clips)
+#  5. Start the server.
+#
+#  Nothing in the Python code mentions a specific college.
+# ============================================================================
+
+institution:
+  name: Indian Institute of Technology Madras
+  short_name: IIT Madras
+  website: iitm.ac.in
+  location: Chennai, Tamil Nadu
+
+  # Optional. How the college's name should be written in each language, so the
+  # spoken clips sound native instead of reading Latin letters. Omit a language
+  # and the short_name above is used -- Sarvam handles code-mixed text well, so
+  # this is a polish step, not a requirement.
+  names:
+    ml: ഐ.ഐ.ടി. മദ്രാസ്
+    ta: ஐ.ஐ.டி. மெட்ராஸ்
+    hi: आई.आई.टी. मद्रास
+    te: ఐ.ఐ.టి. మద్రాస్
+    kn: ಐ.ಐ.ಟಿ. ಮದ್ರಾಸ್
+    bn: আই.আই.টি. মাদ্রাজ
+    mr: आय.आय.टी. मद्रास
+    gu: આઈ.આઈ.ટી. મદ્રાસ
+    pa: ਆਈ.ਆਈ.ਟੀ. ਮਦਰਾਸ
+    or: ଆଇ.ଆଇ.ଟି. ମାଡ୍ରାସ
+
+assistant:
+  name: Mitra
+  tagline: Admissions Assistant
+
+  # Optional, same idea as institution.names: the assistant's name in each
+  # script, so the spoken clips do not read Latin letters aloud mid-sentence.
+  names:
+    ml: മിത്ര
+    ta: மித்ரா
+    hi: मित्रा
+    te: మిత్ర
+    kn: ಮಿತ್ರ
+    bn: মিত্রা
+    mr: मित्रा
+    gu: મિત્રા
+    pa: ਮਿਤਰਾ
+    or: ମିତ୍ରା
+
+prompt:
+  # What the assistant asks for before promising a call back. Change this to
+  # whatever your admissions office actually needs.
+  consultation_ask: your JEE rank or your Class 12 marks
+
+  # Admissions vocabulary specific to your institution. Given to the query
+  # planner so it can repair garbled speech-to-text -- a caller saying "jossa"
+  # should still retrieve JoSAA material.
+  domain_terms: JEE, JEE Advanced, JoSAA, GATE, CAT, B.Tech, M.Tech, cut-off rank
+
+# Where your source documents live. Every .txt .md .pdf .docx .json in here is
+# indexed by `python -m llm.seed_brain`.
+corpus_dir: data
+
+# Which language the picker starts on.
+default_language: ml
+
+# Optional pronunciation fixes, per language. Speech engines spell out unknown
+# acronyms and URLs letter by letter in English; these rewrite them into the
+# local script first. Entirely optional -- omit a language and Sarvam's own
+# text normaliser handles it.
+pronunciation:
+  ml:
+    "iitm.ac.in": ഐ ഐ ടി എം ഡോട്ട് എ സി ഡോട്ട് ഇൻ
+    "IIT Madras": ഐ ഐ ടി മദ്രാസ്
+    "IITM": ഐ ഐ ടി എം
+    "JEE Advanced": ജെ ഇ ഇ അഡ്വാൻസ്ഡ്
+    "JEE": ജെ ഇ ഇ
+    "JoSAA": ജോസ
+    "GATE": ഗേറ്റ്
+    "CAT": ക്യാറ്റ്
+    "B.Tech": ബി ടെക്
+    "M.Tech": എം ടെക്
+    "MBA": എം ബി എ
+  ta:
+    "iitm.ac.in": ஐ ஐ டி எம் டாட் ஏ சி டாட் இன்
+    "IIT Madras": ஐ ஐ டி மெட்ராஸ்
+    "JEE": ஜே ஈ ஈ
+    "JoSAA": ஜோசா
+  hi:
+    "iitm.ac.in": आई आई टी एम डॉट ए सी डॉट इन
+    "IIT Madras": आई आई टी मद्रास
+    "JEE": जे ई ई
+    "JoSAA": जोसा
